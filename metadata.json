@@ -1,0 +1,8 @@
+{
+  "name": "Solenne — Belgian Flax Linen",
+  "description": "Architectural linen garments woven from long-staple Belgian flax in Kortrijk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
