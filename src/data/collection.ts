@@ -48,8 +48,12 @@ export interface WeaveSpec {
   washingNote: string;
 }
 
-export const HERO_CAMPAIGN_IMAGE =
-  '/src/assets/images/hero_linen_campaign_1797052757889.jpg';
+const withBase = (assetPath: string): string =>
+  `${import.meta.env.BASE_URL}${assetPath.replace(/^\/+/, '')}`;
+
+export const HERO_CAMPAIGN_IMAGE = withBase(
+  'src/assets/images/hero_linen_campaign_1797052757889.jpg'
+);
 
 export function formatVnd(amount: number): string {
   return `${amount.toLocaleString('vi-VN')} ₫`;
@@ -64,7 +68,7 @@ export const LINEN_PRODUCTS: LinenProduct[] = [
     gsm: 245,
     weaveType: '245 GSM Twill Dày Dặn',
     availability: 'Còn hàng',
-    image: '/src/assets/images/product_linen_blazer_1797052756232.jpg',
+    image: withBase('src/assets/images/product_linen_blazer_1797052756232.jpg'),
     description:
       'Áo blazer một hàng khuy không lót cắt từ vải linen dệt chéo đã xử lý mềm bằng enzyme. Vai rủ tự nhiên, khuy sừng mộc và đường may bọc viền tinh tế bên trong.',
     fitNotes: 'Phom suông kiến trúc, chuẩn size, dễ phối cùng áo sơ mi hoặc áo thun mỏng.',
@@ -90,7 +94,7 @@ export const LINEN_PRODUCTS: LinenProduct[] = [
     gsm: 195,
     weaveType: '195 GSM Dệt Trơn',
     availability: 'Còn hàng',
-    image: '/src/assets/images/product_linen_dress_1797052757329.jpg',
+    image: withBase('src/assets/images/product_linen_dress_1797052757329.jpg'),
     description:
       'Đầm sát nách dáng chữ A thanh thoát với những đường xếp ly chạy dọc thân trên, xòe nhẹ từ eo. Trang bị túi sườn sâu tiện dụng và khóa kéo ẩn sau lưng.',
     fitNotes: 'Ôm nhẹ phần eo, tùng váy rủ mềm dài ngang bắp chân.',
@@ -116,7 +120,7 @@ export const LINEN_PRODUCTS: LinenProduct[] = [
     gsm: 155,
     weaveType: '155 GSM Voile Mỏng Nhẹ',
     availability: 'Còn hàng',
-    image: '/src/assets/images/product_linen_shirt_1797052757443.jpg',
+    image: withBase('src/assets/images/product_linen_shirt_1797052757443.jpg'),
     description:
       'Sơ mi linen sợi dài được wash đá nhẹ cho cảm giác mềm mại ngay từ lần mặc đầu tiên. Thiết kế cổ mở thoải mái, hai túi ngực nắp gập và khuy xà cừ tự nhiên.',
     fitNotes: 'Phom rộng thoáng nhẹ, vai trễ vừa phải và tà ngang xẻ nhẹ hai bên.',
@@ -142,7 +146,7 @@ export const LINEN_PRODUCTS: LinenProduct[] = [
     gsm: 245,
     weaveType: '245 GSM Twill Dày Dặn',
     availability: 'Còn hàng',
-    image: '/src/assets/images/product_linen_trousers_1797052757743.jpg',
+    image: withBase('src/assets/images/product_linen_trousers_1797052757743.jpg'),
     description:
       'Quần cạp cao xếp ly đôi may từ linen twill dày giữ phom thẳng đứng khi di chuyển. Cạp bản to kéo dài cài khuy corozo tự nhiên.',
     fitNotes: 'Cạp cao tôn dáng, ống suông rộng dài 79 cm đường may trong.',
@@ -168,7 +172,7 @@ export const LINEN_PRODUCTS: LinenProduct[] = [
     gsm: 195,
     weaveType: '195 GSM Dệt Trơn',
     availability: 'Số lượng giới hạn',
-    image: '/src/assets/images/product_linen_tunic_1797052758314.jpg',
+    image: withBase('src/assets/images/product_linen_tunic_1797052758314.jpg'),
     description:
       'Áo tunic tối giản cổ xẻ không ve với măng-séc bản rộng tinh xảo và tà áo dài thanh lịch, lý tưởng khi phối cùng quần linen ống suông.',
     fitNotes: 'Dáng suông nhẹ chữ A, tối ưu sự thông thoáng suốt ngày dài.',
